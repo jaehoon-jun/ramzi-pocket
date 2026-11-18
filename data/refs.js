@@ -54,6 +54,7 @@ window.REFS = [
   { "id": "ref-45", "photo": "ref/photo_1794451687.jpg", "category": "솔로", "title": "자판기 앞", "note": "자판기 옆에 기대 서기, 스티커 많은 곳이면 더 좋음" },
   { "id": "ref-46", "photo": "ref/photo_1794451688.jpg", "category": "솔로", "title": "길거리 택시 잡기", "note": "택시가 지나갈 때 가드레일에 앉아 손 들기" },
   { "id": "ref-48", "photo": "ref/photo_1794451690.jpg", "category": "솔로", "title": "카페 앞에 앉기", "note": "아기자기한 카페 입구 앞에 그냥 앉기만 해도" },
+  { "id": "ref-50", "photo": "ref/photo_1794978222.jpg", "category": "솔로", "title": "여행 구도 16가지", "note": "골목 소실점 · 문 너머 풍경 · 이동 방향 여백 · 낮은 수평선 · 계단 대각선 · 역광 실루엣 · 차창 프레임 · 빗물 반영 등" },
 
   // ---------- 솔로 · 실내 ----------
   { "id": "ref-38", "photo": "ref/photo_1794451682.jpg", "category": ["솔로", "실내"], "title": "생맥주 건배", "note": "맥주잔을 카메라 앞으로 쭉 내밀기" },
