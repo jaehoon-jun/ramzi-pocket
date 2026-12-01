@@ -38,7 +38,7 @@ window.MEMOS = {
     {
       "id": "memo-11",
       "title": "4. 버버리",
-      "body": "체크 셔츠블라우스, 원피스, 버킷햇",
+      "body": "체크 셔츠블라우스, 원피스, 버킷햇, 바막, 트렌치코트, 쁘띠스카프",
       "color": "lavender"
     },
     {
@@ -58,18 +58,6 @@ window.MEMOS = {
       "title": "7. 마쥬 (멀어용)",
       "body": "0\n특이하지 않고 이쁜 옷, 보이면 가고 아님 말공",
       "color": "mint"
-    },
-    {
-      "id": "memo-15",
-      "title": "8. 아디다스 (멀어용)",
-      "body": "북쪽 구석에 있음",
-      "color": "peach"
-    },
-    {
-      "id": "memo-16",
-      "title": "9. 뉴발란스 (멀어용)",
-      "body": "남쪽 구석에 있음\n셋업 트레이닝복",
-      "color": "lavender"
     }
   ]
 };
