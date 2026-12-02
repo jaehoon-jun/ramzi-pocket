@@ -59,6 +59,16 @@ window.SHOPPING = {
       "localPrice": 790,
       "krPrice": 7900,
       "photos": ["muji-pillow-case.png"]
+    },
+    {
+      "id": "item-36",
+      "store": "무인양품",
+      "storeEn": "MUJI",
+      "name": "Women's tank top",
+      "color": "Beige",
+      "localPrice": null,
+      "krPrice": null,
+      "photos": ["muji-womens-tank-top.jpg"]
     }
   ],
   "milan": [
