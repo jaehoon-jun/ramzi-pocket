@@ -69,16 +69,16 @@ window.SHOPPING = {
       "name": "버버리 가방",
       "localPrice": null,
       "krPrice": 500000,
-      "photos": ["photo_1796105953.jpg"]
+      "photos": ["burberry-bag.jpg"]
     },
     {
       "id": "item-25",
       "store": "버버리",
       "storeEn": "BURBERRY",
-      "name": "쁘띠스카프",
+      "name": "쁘띠 실크 스카프",
       "localPrice": null,
-      "krPrice": 200000,
-      "photos": ["스카프.jpg"]
+      "krPrice": 360000,
+      "photos": ["burberry-petit-silk-scarf.jpg"]
     },
     {
       "id": "item-26",
@@ -87,7 +87,88 @@ window.SHOPPING = {
       "name": "바람막이",
       "localPrice": null,
       "krPrice": 700000,
-      "photos": ["photo_1796105957.jpg"]
+      "photos": ["burberry-windbreaker.jpg"]
+    },
+    {
+      "id": "item-27",
+      "store": "버버리",
+      "storeEn": "BURBERRY",
+      "name": "자켓(바막)",
+      "localPrice": null,
+      "krPrice": 2440000,
+      "photos": ["burberry-reversible-jacket.jpg"]
+    },
+    {
+      "id": "item-28",
+      "store": "버버리",
+      "storeEn": "BURBERRY",
+      "name": "반팔 원피스",
+      "localPrice": null,
+      "krPrice": 1760000,
+      "photos": ["burberry-shirt-dress.jpg"]
+    },
+    {
+      "id": "item-29",
+      "store": "버버리",
+      "storeEn": "BURBERRY",
+      "name": "면 셔츠",
+      "localPrice": null,
+      "krPrice": 920000,
+      "photos": ["burberry-cotton-shirt.jpg"]
+    },
+    {
+      "id": "item-30",
+      "store": "버버리",
+      "storeEn": "BURBERRY",
+      "name": "폴로 원피스",
+      "localPrice": null,
+      "krPrice": 1890000,
+      "photos": ["burberry-polo-dress.jpg"]
+    },
+    {
+      "id": "item-31",
+      "store": "버버리",
+      "storeEn": "BURBERRY",
+      "name": "버킷햇",
+      "localPrice": null,
+      "krPrice": 630000,
+      "photos": ["burberry-bucket-hat.jpg"]
+    },
+    {
+      "id": "item-32",
+      "store": "몽클레르",
+      "storeEn": "MONCLER",
+      "name": "바람막이 (스키 재킷)",
+      "localPrice": 1930,
+      "krPrice": 2000000,
+      "photos": ["moncler-ski-jacket.jpg"]
+    },
+    {
+      "id": "item-33",
+      "store": "몽클레르",
+      "storeEn": "MONCLER",
+      "name": "조끼",
+      "localPrice": 1060,
+      "krPrice": null,
+      "photos": ["moncler-vest.jpg"]
+    },
+    {
+      "id": "item-34",
+      "store": "마쥬",
+      "storeEn": "MAJE",
+      "name": "원피스",
+      "localPrice": null,
+      "krPrice": 290000,
+      "photos": []
+    },
+    {
+      "id": "item-35",
+      "store": "마쥬",
+      "storeEn": "MAJE",
+      "name": "캐시미어 니트(가디건)",
+      "localPrice": null,
+      "krPrice": 200000,
+      "photos": []
     }
   ]
 };
