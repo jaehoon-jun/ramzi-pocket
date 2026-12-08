@@ -88,7 +88,7 @@ window.SHOPPING = {
       "name": "쁘띠 실크 스카프",
       "localPrice": null,
       "krPrice": 360000,
-      "photos": ["burberry-petit-silk-scarf.jpg"]
+      "photos": []
     },
     {
       "id": "item-26",
@@ -97,7 +97,7 @@ window.SHOPPING = {
       "name": "바람막이",
       "localPrice": null,
       "krPrice": 700000,
-      "photos": ["burberry-windbreaker.jpg"]
+      "photos": []
     },
     {
       "id": "item-27",
@@ -106,7 +106,7 @@ window.SHOPPING = {
       "name": "자켓(바막)",
       "localPrice": null,
       "krPrice": 2440000,
-      "photos": ["burberry-reversible-jacket.jpg"]
+      "photos": []
     },
     {
       "id": "item-28",
@@ -115,7 +115,7 @@ window.SHOPPING = {
       "name": "반팔 원피스",
       "localPrice": null,
       "krPrice": 1760000,
-      "photos": ["burberry-shirt-dress.jpg"]
+      "photos": []
     },
     {
       "id": "item-29",
@@ -151,7 +151,7 @@ window.SHOPPING = {
       "name": "바람막이 (스키 재킷)",
       "localPrice": 1930,
       "krPrice": 2000000,
-      "photos": ["moncler-ski-jacket.jpg"]
+      "photos": []
     },
     {
       "id": "item-33",
@@ -160,7 +160,7 @@ window.SHOPPING = {
       "name": "조끼",
       "localPrice": 1060,
       "krPrice": null,
-      "photos": ["moncler-vest.jpg"]
+      "photos": []
     },
     {
       "id": "item-34",
