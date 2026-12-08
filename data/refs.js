@@ -26,6 +26,9 @@ window.REFS = [
   { "id": "ref-34", "photo": "ref/photo_1794451680.jpg", "category": "커플", "title": "겉옷 같이 덮어쓰기", "note": "비 오는 날 자켓을 우산처럼" },
   { "id": "ref-28", "photo": "ref/photo_1794451673.jpg", "category": "커플", "title": "구도: 나뭇잎 걸치기", "note": "위 1/3은 근경 나뭇잎, 인물은 가운데 아래 (둘이 앉은 뒷모습)" },
   { "id": "ref-30", "photo": "ref/photo_1794451676.jpg", "category": "커플", "title": "구도: 꽃 너머로 찍기", "note": "아래 1/3은 근경 꽃, 인물과 랜드마크를 세로 한 줄로" },
+  { "id": "ref-51", "photo": "ref/photo_1796696707.jpg", "category": "커플", "title": "이마에 입맞춤 클로즈업", "note": "둘 다 눈 감고, 한 손으로 머리 감싸기. 역광 햇살로 따뜻하게" },
+  { "id": "ref-52", "photo": "ref/photo_1796696708.jpg", "category": "커플", "title": "뒤에서 껴안고 볼 기대기", "note": "돌담 골목에서. 가까이 한 컷 + 하늘 크게 넣은 원경 한 컷" },
+  { "id": "ref-53", "photo": "ref/photo_1796696709.jpg", "category": "커플", "title": "등 맞대고 돌아보기", "note": "한 명은 앞을 보고, 한 명은 어깨 너머로 카메라 보며 미소" },
 
   // ---------- 솔로 ----------
   { "id": "ref-14", "photo": "ref/photo_1794451661.jpg", "category": "솔로", "title": "무게 중심 이동", "note": "한쪽 다리에 무게 싣고 벽에 손 짚기" },
